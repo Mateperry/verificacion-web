@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verificación Exitosa</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        background-color: #f6f6f6;
+        text-align: center;
+        padding-top: 100px;
+      }
+      h1 {
+        color: #007b5e;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>✅ Correo verificado correctamente</h1>
+    <p>Puedes regresar a la aplicación.</p>
+
+    <script>
+      // Esto redirige automáticamente a la app móvil (deep link)
+      setTimeout(() => {
+        window.location.href = "mirefugioapp://login"; // 👈 cambia por tu deep link
+      }, 2000);
+    </script>
+  </body>
+</html>
